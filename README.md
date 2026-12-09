@@ -1,4 +1,4 @@
-# A PHP client for OneVision Amendo
+# (Abandoned, no further development) A PHP client for OneVision Amendo
 
 [OneVision Amendo](https://www.onevision.com/solutions/image-editing/amendo/)
 is automated image enhancement software.
@@ -6,7 +6,8 @@ This PHP client library uses its REST API.
 
 This is not an official library supplied by the OneVision vendor.
 It has been developed for the WoodWing Assets project at the German
-[SPIEGEL Gruppe](https://www.spiegelgruppe.de), 2020.
+[SPIEGEL Gruppe](https://www.spiegelgruppe.de), 2020. 
+*Not in use or development anymore since December 2026.*
 
 ## Installation
 
